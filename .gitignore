@@ -3,6 +3,5 @@
 .RData
 .Ruserdata
 .Renviron
-output/*
 R/*
 scripts/mdts_script.R
