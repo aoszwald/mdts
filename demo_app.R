@@ -7,7 +7,7 @@ library(data.table)
 library(dplyr)
 
 ui <- fluidPage(
-  tags$h3("VCF → annotate_variants() → Variant Viewer"),
+  tags$h3("VCF annotator / viewer - FOR CONCEPT DEMONSTRATION ONLY"),
   fileInput(
     inputId = "vcf",
     label = "Upload a .vcf file",
