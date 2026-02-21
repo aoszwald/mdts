@@ -1,0 +1,2 @@
+# This repository contains the resources used in the Molecular Diagnostics Training School.
+This is a minimal repository, so there is no detailed readme (yet). You can download the entire code or clone the repo, but you will have to find the instructions elsewhere :). 
