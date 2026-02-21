@@ -54,6 +54,24 @@ t.test(d$measurements~size)
 
 
 
+# -------------------------------------------------------------------------
+# 1 - INSTALLING AND LOADING PACKAGES ---------------------------------------------
+# -------------------------------------------------------------------------
+
+
+
+# install a package from CRAN
+install.packages("randomcoloR")
+
+# load an installed package
+library(randomcoloR)
+
+
+
+library(dplyr)
+library(data.table)
+
+
 
 
 
@@ -70,32 +88,13 @@ log(sqrt(sum(d$measurements)))
 
 
 
-# -------------------------------------------------------------------------
-# 1 - INSTALLING AND LOADING PACKAGES ---------------------------------------------
-# -------------------------------------------------------------------------
-
-
-
-# install a package from CRAN
-install.packages("randomcoloR")
-
-# load an installed package
-library(randomcoloR)
-
-
-
-
-
-
-
 
 
 
 # -------------------------------------------------------------------------
-# LOAD AND INSPECT DATA ---------------------------------------------------
+# 2 - LOAD AND INSPECT DATA ---------------------------------------------------
 # -------------------------------------------------------------------------
-library(dplyr)
-library(data.table)
+
 
 
 # read a tab-delimited file 
@@ -174,16 +173,16 @@ nrow(variants_filtered)
 
 
 variants_filtered <- variants %>%
-  
+
   # 1st filter step  
   filter(clinvar.sig %in% c("Pathogenic","Likely pathogenic")) %>%
-  
+
   # 2nd filter step
   filter(vcfinfo.af > 0.05 & vcfinfo.tot_reads > 100) %>%
-  
+
   # select columns
   select(hugo, cchange, achange, vcfinfo.af) %>% 
-  
+
   # multiply and round VAF to 2 digits
   mutate(vcfinfo.af = round(vcfinfo.af * 100, 2))
 
@@ -208,7 +207,7 @@ write.table(variants_filtered, "output/filtered_variants.txt", sep = "\t", row.n
 
 
 # -------------------------------------------------------------------------
-# 2 - FUNCTIONS - reuseable building blocks of your script
+# 3 - FUNCTIONS - reuseable building blocks of your script
 # -------------------------------------------------------------------------
 
 
@@ -235,12 +234,12 @@ filter_variants(variants)
 # This is NOT representative of a diagnostic process!
 
 load_filter_select_save <- function(vcf_path, out_path) {
-  
+
   # function body
   
   # read the input file within the function
   df <- fread(vcf_path, sep = "\t", skip = "uid\tchrom")
-  
+
   # perform filtering etc. within the function
   df %>% 
     
@@ -274,12 +273,12 @@ load_filter_select_save("input/LS411N.mutect2.vcf.gz.variant.tsv",
 # joins will make your life easier
 
 variants2 <- 
-  
-  
-  
-  
-  # -------------------------------------------------------------------------
-# 2 - PLOTS ---------------------------------------
+
+
+
+
+# -------------------------------------------------------------------------
+# 4 - PLOTS ---------------------------------------
 # -------------------------------------------------------------------------
 
 library(ggplot2)
@@ -309,7 +308,7 @@ ggplot(df, aes(x = time, y = var3)) +
 
 
 
-
+ 
 # plotting functions typically use "long" table format - every value has its own row
 df_long <- df %>% tidyr::pivot_longer(c("var1", "var2", "var3"))
 
@@ -404,7 +403,7 @@ variants_coords <- variants %>%
 
 gr_variants <- makeGRangesFromDataFrame(variants_coords)
 
-tso500_bed <- fread("input/ex1/TSO500_DNA.target_bed_somatic_callable_regions_hg38.bed") %>% select(1:3)
+tso500_bed <- fread("input/TSO500_DNA.target_bed_somatic_callable_regions_hg38.bed") %>% select(1:3)
 colnames(tso500_bed) <- c("chrom","start","end")
 
 gr_tso500 <- makeGRangesFromDataFrame(tso500_bed)
@@ -421,12 +420,13 @@ variants_tso %>% select(hugo, cchange, achange)
 
 
 # -------------------------------------------------------------------------
-# 3 - USE R TO MOVE BEYOND R ----------------------------------------------
+# 5 - USE R TO MOVE BEYOND R ----------------------------------------------
 # -------------------------------------------------------------------------
 
-# 3.1 - execute shell commands via system() -------------------------------
+# 5.1 - execute shell commands via system() -------------------------------
 
 # Call opencravat annotation
+# this will require that you have opencravat installed (on a linux machine)
 
 annotate_variants <- function(gz_path) {
   

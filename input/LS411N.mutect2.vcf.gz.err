@@ -1,0 +1,35 @@
+SOURCE:error.mapper         
+LINE:567
+INPUT:11640	chr8	47954350	T	-
+ERROR:None
+#
+SOURCE:error.mapper         
+LINE:40
+INPUT:22185	chr18	33333179	TT	-
+ERROR:None
+#
+SOURCE:error.mapper         
+LINE:42
+INPUT:22187	chr18	33333181	-	T
+ERROR:None
+#
+SOURCE:error.mapper         
+LINE:550
+INPUT:15775	chr11	112082566	-	A
+ERROR:None
+#
+SOURCE:error.mapper         
+LINE:587
+INPUT:15812	chr11	117351934	-	A
+ERROR:None
+#
+SOURCE:error.mapper         
+LINE:1064
+INPUT:12137	chr8	144464276	C	-
+ERROR:None
+#
+SOURCE:error.mapper         
+LINE:934
+INPUT:6471	chr5	132595761	-	A
+ERROR:None
+#

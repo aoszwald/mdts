@@ -1,0 +1,222 @@
+2026/02/21 16:25:41 cravat               /home/andre/miniconda3/envs/opencravat/bin/oc run input/LS411N.mutect2.vcf.gz -l hg38 -a civic_gene clinvar clinvar_acmg cosmic cosmic_gene gnomad3 ucscgenomebrowser -t tsv
+2026/02/21 16:25:41 cravat               started: Sat Feb 21 16:25:41 2026
+2026/02/21 16:25:41 cravat               input files: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz
+2026/02/21 16:25:41 cravat               input assembly: hg38
+2026/02/21 16:25:41 cravat               version: open-cravat 2.17.0 /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat
+2026/02/21 16:25:41 cravat               version: civic_gene 2025.12.01 /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/annotators/civic_gene
+2026/02/21 16:25:41 cravat               version: clinvar 2025.12.01 /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/annotators/clinvar
+2026/02/21 16:25:41 cravat               version: clinvar_acmg 2025.12.01 /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/annotators/clinvar_acmg
+2026/02/21 16:25:41 cravat               version: cosmic 100.0.0 /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/annotators/cosmic
+2026/02/21 16:25:41 cravat               version: cosmic_gene 100.0.0 /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/annotators/cosmic_gene
+2026/02/21 16:25:41 cravat               version: gnomad3 1.1.0 /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/annotators/gnomad3
+2026/02/21 16:25:41 cravat               version: ucscgenomebrowser 1.1.0 /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/annotators/ucscgenomebrowser
+2026/02/21 16:25:41 cravat               version: hg38 1.47.2 /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38
+2026/02/21 16:25:41 cravat               version: tsvreporter 2.1.0 /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/reporters/tsvreporter
+2026/02/21 16:25:41 cravat.converter     started: Sat Feb 21 16:25:41 2026
+2026/02/21 16:25:41 cravat.converter     Input file(s): /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz
+2026/02/21 16:25:41 cravat.converter     input format: vcf
+2026/02/21 16:25:44 cravat.converter     error lines: 0
+2026/02/21 16:25:44 cravat.converter     finished: Sat Feb 21 16:25:44 2026
+2026/02/21 16:25:44 cravat.converter     num input lines: 25102
+2026/02/21 16:25:44 cravat.converter     runtime: 2.636
+2026/02/21 16:25:44 cravat               num_workers: 19
+2026/02/21 16:25:44 cravat               input line chunksize=1384 total number of input lines=26303 number of chunks=19
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:44 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/input/LS411N.mutect2.vcf.gz.crv
+2026/02/21 16:25:46 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        started: Sat Feb 21 16:25:47 2026 | 280232
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        mapper database: /home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/data/gene_47_10000.sqlite
+2026/02/21 16:25:47 cravat.mapper        started: Sat Feb 21 16:25:47 2026 | 175665
+2026/02/21 16:25:47 cravat.mapper        started: Sat Feb 21 16:25:47 2026 | 611955
+2026/02/21 16:25:47 cravat.mapper        started: Sat Feb 21 16:25:47 2026 | 70054
+2026/02/21 16:25:47 cravat.mapper        Traceback (most recent call last):
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/base_mapper.py", line 301, in run_as_slave
+    crx_data = self.map(crv_data)
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/hg38.py", line 1085, in map
+    so, achange, cchange, coding = self._get_del_map_data(
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/hg38.py", line 1996, in _get_del_map_data
+    so, achange = self._get_del_cds_cds_data(
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/hg38.py", line 4501, in _get_del_cds_cds_data
+    ref_codon_start = codonnum_to_codon[self._get_codonnum(tid, ref_tpos_start)]
+KeyError: None
+2026/02/21 16:25:47 cravat.mapper        started: Sat Feb 21 16:25:47 2026 | 140730
+2026/02/21 16:25:47 cravat.mapper        started: Sat Feb 21 16:25:47 2026 | 501601
+2026/02/21 16:25:48 cravat.mapper        started: Sat Feb 21 16:25:48 2026 | 389190
+2026/02/21 16:25:48 cravat.mapper        started: Sat Feb 21 16:25:48 2026 | 209615
+2026/02/21 16:25:48 cravat.mapper        started: Sat Feb 21 16:25:48 2026 | 648779
+2026/02/21 16:25:48 cravat.mapper        started: Sat Feb 21 16:25:48 2026 | 463364
+2026/02/21 16:25:48 cravat.mapper        started: Sat Feb 21 16:25:48 2026 | 426013
+2026/02/21 16:25:48 cravat.mapper        started: Sat Feb 21 16:25:48 2026 | 104923
+2026/02/21 16:25:48 cravat.mapper        started: Sat Feb 21 16:25:48 2026 | 316110
+2026/02/21 16:25:48 cravat.mapper        started: Sat Feb 21 16:25:48 2026 | 538207
+2026/02/21 16:25:48 cravat.mapper        started: Sat Feb 21 16:25:48 2026 | 243852
+2026/02/21 16:25:48 cravat.mapper        started: Sat Feb 21 16:25:48 2026 | 35386
+2026/02/21 16:25:48 cravat.mapper        started: Sat Feb 21 16:25:48 2026 | 575329
+2026/02/21 16:25:48 cravat.mapper        Traceback (most recent call last):
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/base_mapper.py", line 301, in run_as_slave
+    crx_data = self.map(crv_data)
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/hg38.py", line 1085, in map
+    so, achange, cchange, coding = self._get_del_map_data(
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/hg38.py", line 1996, in _get_del_map_data
+    so, achange = self._get_del_cds_cds_data(
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/hg38.py", line 4513, in _get_del_cds_cds_data
+    ref_codon_end = codonnum_to_codon[self._get_codonnum(tid, ref_tpos_end)]
+KeyError: None
+2026/02/21 16:25:48 cravat.mapper        started: Sat Feb 21 16:25:48 2026 | 352757
+2026/02/21 16:25:48 cravat.mapper        Traceback (most recent call last):
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/base_mapper.py", line 301, in run_as_slave
+    crx_data = self.map(crv_data)
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/hg38.py", line 1060, in map
+    so, achange, cchange, coding = self._get_ins_map_data(
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/hg38.py", line 1412, in _get_ins_map_data
+    so, achange = self._get_ins_cds_data(
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/hg38.py", line 5735, in _get_ins_cds_data
+    achange = f"p.{aanum_to_aa[ref_aa_found]}{ref_apos_found}{aanum_to_aa[alt_aas[i_found]]}fs{aanum_to_aa[TER]}?"
+KeyError: None
+2026/02/21 16:25:48 cravat.mapper        started: Sat Feb 21 16:25:48 2026 | 0
+2026/02/21 16:25:48 cravat.mapper        finished: Sat Feb 21 16:25:48 2026 | 175665
+2026/02/21 16:25:48 cravat.mapper        runtime:  0.636
+2026/02/21 16:25:48 cravat.mapper        Traceback (most recent call last):
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/base_mapper.py", line 301, in run_as_slave
+    crx_data = self.map(crv_data)
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/hg38.py", line 1060, in map
+    so, achange, cchange, coding = self._get_ins_map_data(
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/hg38.py", line 1412, in _get_ins_map_data
+    so, achange = self._get_ins_cds_data(
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/hg38.py", line 5735, in _get_ins_cds_data
+    achange = f"p.{aanum_to_aa[ref_aa_found]}{ref_apos_found}{aanum_to_aa[alt_aas[i_found]]}fs{aanum_to_aa[TER]}?"
+KeyError: None
+2026/02/21 16:25:48 cravat.mapper        finished: Sat Feb 21 16:25:48 2026 | 280232
+2026/02/21 16:25:48 cravat.mapper        runtime:  1.055
+2026/02/21 16:25:48 cravat.mapper        Traceback (most recent call last):
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/base_mapper.py", line 301, in run_as_slave
+    crx_data = self.map(crv_data)
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/hg38.py", line 1060, in map
+    so, achange, cchange, coding = self._get_ins_map_data(
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/hg38.py", line 1412, in _get_ins_map_data
+    so, achange = self._get_ins_cds_data(
+  File "/home/andre/miniconda3/envs/opencravat/lib/python3.10/site-packages/cravat/modules/mappers/hg38/hg38.py", line 5735, in _get_ins_cds_data
+    achange = f"p.{aanum_to_aa[ref_aa_found]}{ref_apos_found}{aanum_to_aa[alt_aas[i_found]]}fs{aanum_to_aa[TER]}?"
+KeyError: None
+2026/02/21 16:25:48 cravat.mapper        finished: Sat Feb 21 16:25:48 2026 | 426013
+2026/02/21 16:25:48 cravat.mapper        runtime:  0.604
+2026/02/21 16:25:48 cravat.mapper        finished: Sat Feb 21 16:25:48 2026 | 389190
+2026/02/21 16:25:48 cravat.mapper        runtime:  0.695
+2026/02/21 16:25:48 cravat.mapper        finished: Sat Feb 21 16:25:48 2026 | 538207
+2026/02/21 16:25:48 cravat.mapper        runtime:  0.666
+2026/02/21 16:25:48 cravat.mapper        finished: Sat Feb 21 16:25:48 2026 | 501601
+2026/02/21 16:25:48 cravat.mapper        runtime:  0.736
+2026/02/21 16:25:48 cravat.mapper        finished: Sat Feb 21 16:25:48 2026 | 611955
+2026/02/21 16:25:48 cravat.mapper        runtime:  1.061
+2026/02/21 16:25:48 cravat.mapper        finished: Sat Feb 21 16:25:48 2026 | 648779
+2026/02/21 16:25:48 cravat.mapper        runtime:  0.705
+2026/02/21 16:25:48 cravat.mapper        finished: Sat Feb 21 16:25:48 2026 | 35386
+2026/02/21 16:25:48 cravat.mapper        runtime:  0.718
+2026/02/21 16:25:48 cravat.mapper        finished: Sat Feb 21 16:25:48 2026 | 0
+2026/02/21 16:25:48 cravat.mapper        runtime:  0.715
+2026/02/21 16:25:48 cravat.mapper        finished: Sat Feb 21 16:25:48 2026 | 316110
+2026/02/21 16:25:48 cravat.mapper        runtime:  0.776
+2026/02/21 16:25:48 cravat.mapper        finished: Sat Feb 21 16:25:48 2026 | 140730
+2026/02/21 16:25:48 cravat.mapper        runtime:  0.855
+2026/02/21 16:25:48 cravat.mapper        finished: Sat Feb 21 16:25:48 2026 | 463364
+2026/02/21 16:25:48 cravat.mapper        runtime:  0.794
+2026/02/21 16:25:48 cravat.mapper        finished: Sat Feb 21 16:25:48 2026 | 209615
+2026/02/21 16:25:48 cravat.mapper        runtime:  0.834
+2026/02/21 16:25:48 cravat.mapper        finished: Sat Feb 21 16:25:48 2026 | 70054
+2026/02/21 16:25:48 cravat.mapper        runtime:  0.941
+2026/02/21 16:25:48 cravat.mapper        finished: Sat Feb 21 16:25:48 2026 | 352757
+2026/02/21 16:25:48 cravat.mapper        runtime:  0.930
+2026/02/21 16:25:49 cravat.mapper        finished: Sat Feb 21 16:25:49 2026 | 243852
+2026/02/21 16:25:49 cravat.mapper        runtime:  1.232
+2026/02/21 16:25:49 cravat.mapper        finished: Sat Feb 21 16:25:49 2026 | 104923
+2026/02/21 16:25:49 cravat.mapper        runtime:  1.789
+2026/02/21 16:25:51 cravat.mapper        finished: Sat Feb 21 16:25:51 2026 | 575329
+2026/02/21 16:25:51 cravat.mapper        runtime:  3.187
+2026/02/21 16:25:51 cravat               num_workers: 19
+2026/02/21 16:25:51 cravat.ucscgenomebrowser started: Sat Feb 21 16:25:51 2026
+2026/02/21 16:25:51 cravat.cosmic_gene   started: Sat Feb 21 16:25:51 2026
+2026/02/21 16:25:51 cravat.clinvar_acmg  started: Sat Feb 21 16:25:51 2026
+2026/02/21 16:25:51 cravat.civic_gene    started: Sat Feb 21 16:25:51 2026
+2026/02/21 16:25:51 cravat.gnomad3       started: Sat Feb 21 16:25:51 2026
+2026/02/21 16:25:51 cravat.cosmic        started: Sat Feb 21 16:25:51 2026
+2026/02/21 16:25:51 cravat.clinvar       started: Sat Feb 21 16:25:51 2026
+2026/02/21 16:25:52 cravat.cosmic_gene   finished: Sat Feb 21 16:25:52 2026
+2026/02/21 16:25:52 cravat.cosmic_gene   runtime: 0.576s
+2026/02/21 16:25:52 cravat.gnomad3       finished: Sat Feb 21 16:25:52 2026
+2026/02/21 16:25:52 cravat.gnomad3       runtime: 0.789s
+2026/02/21 16:25:52 cravat.ucscgenomebrowser finished: Sat Feb 21 16:25:52 2026
+2026/02/21 16:25:52 cravat.ucscgenomebrowser runtime: 1.113s
+2026/02/21 16:25:53 cravat.clinvar       finished: Sat Feb 21 16:25:53 2026
+2026/02/21 16:25:53 cravat.clinvar       runtime: 1.328s
+2026/02/21 16:25:55 cravat.cosmic        finished: Sat Feb 21 16:25:55 2026
+2026/02/21 16:25:55 cravat.cosmic        runtime: 3.587s
+2026/02/21 16:25:55 cravat.clinvar_acmg  finished: Sat Feb 21 16:25:55 2026
+2026/02/21 16:25:55 cravat.clinvar_acmg  runtime: 4.024s
+2026/02/21 16:25:59 cravat.civic_gene    finished: Sat Feb 21 16:25:59 2026
+2026/02/21 16:25:59 cravat.civic_gene    runtime: 7.392s
+2026/02/21 16:26:00 cravat.aggregator    level: variant
+2026/02/21 16:26:00 cravat.aggregator    input directory: /home/andre/Sync/mptools/mdts/input
+2026/02/21 16:26:00 cravat.aggregator    started: Sat Feb 21 16:26:00 2026
+2026/02/21 16:26:02 cravat.aggregator    finished: Sat Feb 21 16:26:02 2026
+2026/02/21 16:26:02 cravat.aggregator    runtime: 2.501
+2026/02/21 16:26:02 cravat.aggregator    level: gene
+2026/02/21 16:26:02 cravat.aggregator    input directory: /home/andre/Sync/mptools/mdts/input
+2026/02/21 16:26:02 cravat.aggregator    started: Sat Feb 21 16:26:02 2026
+2026/02/21 16:26:02 cravat.aggregator    finished: Sat Feb 21 16:26:02 2026
+2026/02/21 16:26:02 cravat.aggregator    runtime: 0.164
+2026/02/21 16:26:02 cravat.aggregator    level: sample
+2026/02/21 16:26:02 cravat.aggregator    input directory: /home/andre/Sync/mptools/mdts/input
+2026/02/21 16:26:02 cravat.aggregator    started: Sat Feb 21 16:26:02 2026
+2026/02/21 16:26:03 cravat.aggregator    finished: Sat Feb 21 16:26:03 2026
+2026/02/21 16:26:03 cravat.aggregator    runtime: 0.253
+2026/02/21 16:26:03 cravat.aggregator    level: mapping
+2026/02/21 16:26:03 cravat.aggregator    input directory: /home/andre/Sync/mptools/mdts/input
+2026/02/21 16:26:03 cravat.aggregator    started: Sat Feb 21 16:26:03 2026
+2026/02/21 16:26:03 cravat.aggregator    finished: Sat Feb 21 16:26:03 2026
+2026/02/21 16:26:03 cravat.aggregator    runtime: 0.147
+2026/02/21 16:26:03 cravat.tagsampler    started: Sat Feb 21 16:26:03 2026
+2026/02/21 16:26:05 cravat.tagsampler    finished: Sat Feb 21 16:26:05 2026
+2026/02/21 16:26:05 cravat.tagsampler    runtime: 1.854
+2026/02/21 16:26:05 cravat.vcfinfo       started: Sat Feb 21 16:26:05 2026
+2026/02/21 16:26:07 cravat.vcfinfo       finished: Sat Feb 21 16:26:07 2026
+2026/02/21 16:26:07 cravat.vcfinfo       runtime: 2.123
+2026/02/21 16:26:07 cravat.tsvreporter   started: Sat Feb 21 16:26:07 2026
+2026/02/21 16:26:07 cravat.mapper        input file: /home/andre/Sync/mptools/mdts/__dummy__
+2026/02/21 16:26:10 cravat.tsvreporter   finished: Sat Feb 21 16:26:10 2026
+2026/02/21 16:26:10 cravat.tsvreporter   runtime: 2.568
+2026/02/21 16:26:10 cravat               finished: Sat Feb 21 16:26:10 2026
+2026/02/21 16:26:10 cravat               runtime: 29.042s
